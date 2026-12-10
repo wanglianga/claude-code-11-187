@@ -1,0 +1,29 @@
+{
+  "name": "solar-config-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "屋顶太阳能设备配置台 — React + TypeScript + Vite 静态交付",
+  "type": "module",
+  "scripts": {
+    "gen:data": "node scripts/gen-data.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/gen-data.mjs && tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "serve:dist": "node scripts/serve-dist.mjs",
+    "verify": "node scripts/verify.mjs",
+    "verify:setup": "playwright install chromium"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "playwright": "1.49.1",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}

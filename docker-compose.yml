@@ -1,0 +1,11 @@
+services:
+  solar-console:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: solar-config-console:1.0.0
+    container_name: solar-config-console
+    ports:
+      # 浏览器访问 http://localhost:8080
+      - "8080:80"
+    restart: unless-stopped

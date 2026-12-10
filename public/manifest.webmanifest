@@ -1,0 +1,19 @@
+{
+  "name": "阳工 · 屋顶太阳能配置台",
+  "short_name": "阳工配置台",
+  "description": "屋顶太阳能板/逆变器/储能选型、兼容校验、布局与报价复演",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b3d2e",
+  "theme_color": "#0b3d2e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
